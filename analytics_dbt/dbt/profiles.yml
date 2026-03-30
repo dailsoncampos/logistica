@@ -1,0 +1,7 @@
+freight_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('FREIGHT_DB_PATH', '../freight.duckdb') }}"
+      threads: 4

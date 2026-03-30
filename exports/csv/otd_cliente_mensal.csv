@@ -1,0 +1,360 @@
+﻿cliente_nome,cliente_segmento,sla_dias,mes_referencia,n_entregas,n_no_prazo,n_atraso_leve,n_atraso_grave,atraso_medio_h,atraso_medio_quando_atrasado,receita_frete,distancia_media_km,n_veiculos_utilizados,n_motoristas_utilizados,otd_pct,taxa_atraso_grave_pct,sla_em_risco
+Pharma Logistics,Farmacêutico,1,2022-02-01,8,8,0,0,1.3,,78685.61,1376.0,8,8,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2022-03-01,5,5,0,0,1.0,,38485.42,1613.0,5,5,100.0,0.0,False
+E-Commerce Express,Varejo,2,2022-04-01,3,3,0,0,0.5,,17681.1,2104.0,3,3,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2022-05-01,7,6,1,0,1.5,5.5,84819.02,2879.0,7,7,85.71,0.0,False
+Petroquímica Leste,Petroquímico,3,2022-06-01,10,10,0,0,1.2,,93040.99,2193.0,10,9,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2022-08-01,4,3,1,0,1.7,5.2,36393.64,2222.0,4,4,75.0,0.0,True
+FrigoBrasil S.A.,Alimentos,2,2023-03-01,7,7,0,0,0.6,,33346.51,1380.0,7,7,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2023-03-01,7,6,1,0,1.6,3.5,42331.58,1298.0,7,6,85.71,0.0,False
+E-Commerce Express,Varejo,2,2023-09-01,6,5,0,1,4.1,17.9,73718.87,2010.0,6,5,83.33,16.67,False
+Agro Exporta Ltda,Agronegócio,3,2023-10-01,11,10,1,0,1.5,3.7,114506.78,1810.0,10,10,90.91,0.0,False
+Pharma Logistics,Farmacêutico,1,2024-01-01,7,6,0,1,1.4,5.4,52622.72,1426.0,7,7,85.71,14.29,False
+Pharma Logistics,Farmacêutico,1,2024-03-01,11,8,3,0,2.0,3.9,46841.73,989.0,9,10,72.73,0.0,True
+Petroquímica Leste,Petroquímico,3,2024-06-01,4,4,0,0,1.0,,12019.96,1137.0,4,4,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2024-10-01,4,4,0,0,1.2,,42147.96,2020.0,4,4,100.0,0.0,False
+E-Commerce Express,Varejo,2,2022-02-01,4,4,0,0,1.0,,54915.71,2304.0,4,4,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2022-04-01,6,5,0,1,8.4,46.5,34741.09,1126.0,6,6,83.33,16.67,False
+Papel & Celulose Norte,Papel/celulose,6,2022-09-01,4,4,0,0,1.5,,12455.18,1298.0,4,4,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2022-12-01,6,4,2,0,1.9,3.7,29927.69,1046.0,6,6,66.67,0.0,True
+Auto Peças Sul,Automotivo,2,2023-01-01,8,8,0,0,0.9,,68050.09,2048.0,8,7,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2023-02-01,11,11,0,0,0.8,,85484.92,1423.0,10,11,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2023-05-01,7,7,0,0,1.4,,47359.17,1786.0,7,7,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2023-06-01,4,4,0,0,1.4,,34506.68,1369.0,3,4,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2023-07-01,5,5,0,0,1.4,,21188.48,1112.0,5,5,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2023-08-01,7,6,1,0,1.6,5.3,100973.14,1885.0,7,7,85.71,0.0,False
+Pharma Logistics,Farmacêutico,1,2023-09-01,4,4,0,0,1.3,,58501.62,1984.0,4,4,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2023-11-01,4,4,0,0,1.0,,32253.86,1640.0,4,4,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2023-12-01,11,11,0,0,1.1,,74373.27,1332.0,11,11,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2023-12-01,4,4,0,0,1.0,,15260.79,1299.0,4,4,100.0,0.0,False
+E-Commerce Express,Varejo,2,2024-01-01,11,9,2,0,1.6,5.2,82256.5,1456.0,9,10,81.82,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2024-02-01,7,5,2,0,4.0,12.3,65316.79,1657.0,7,7,71.43,0.0,True
+E-Commerce Express,Varejo,2,2024-03-01,5,5,0,0,0.7,,37132.53,1460.0,5,5,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2024-04-01,4,4,0,0,0.8,,26942.57,1345.0,4,4,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2024-04-01,7,6,0,1,4.2,22.1,42737.96,1336.0,7,7,85.71,14.29,False
+Auto Peças Sul,Automotivo,2,2024-09-01,8,6,2,0,2.1,7.0,49132.4,1084.0,8,8,75.0,0.0,True
+Papel & Celulose Norte,Papel/celulose,6,2024-11-01,5,5,0,0,1.4,,71032.25,1649.0,5,5,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2024-12-01,371,344,20,7,1.5,9.1,3328258.4,1887.0,66,89,92.72,1.89,False
+Cimentos Centro-Oeste,Construção,5,2022-01-01,5,4,1,0,4.4,18.2,36547.99,1497.0,5,5,80.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2022-01-01,3,3,0,0,0.8,,8939.33,499.0,2,3,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2022-02-01,5,3,2,0,3.4,7.1,60365.46,2559.0,5,4,60.0,0.0,True
+Cooperativa Grãos Sul,Agronegócio,4,2022-05-01,10,10,0,0,1.3,,84520.59,1612.0,7,10,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2022-05-01,8,8,0,0,0.6,,71748.67,2445.0,7,8,100.0,0.0,False
+E-Commerce Express,Varejo,2,2022-09-01,9,8,1,0,1.9,8.1,66372.36,1489.0,9,9,88.89,0.0,False
+Distribuidora NordEst,Distribuição,4,2022-10-01,8,8,0,0,0.7,,77591.95,2949.0,8,8,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2022-10-01,4,4,0,0,1.0,,36429.17,2619.0,4,4,100.0,0.0,False
+E-Commerce Express,Varejo,2,2023-02-01,5,5,0,0,1.3,,36122.82,1300.0,5,5,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2023-03-01,4,4,0,0,0.7,,33398.48,1898.0,4,4,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2023-04-01,11,10,1,0,2.6,15.9,72191.84,2231.0,11,10,90.91,0.0,False
+Distribuidora NordEst,Distribuição,4,2023-04-01,11,10,1,0,1.5,6.4,98658.41,1625.0,11,11,90.91,0.0,False
+E-Commerce Express,Varejo,2,2023-07-01,9,8,1,0,1.1,2.3,56303.78,1251.0,9,9,88.89,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2023-08-01,3,2,1,0,4.5,11.5,9390.9,679.0,3,3,66.67,0.0,True
+Agro Exporta Ltda,Agronegócio,3,2023-11-01,4,3,1,0,1.7,2.7,47082.96,2198.0,4,4,75.0,0.0,True
+Papel & Celulose Norte,Papel/celulose,6,2024-01-01,4,4,0,0,0.8,,32930.6,2015.0,4,4,100.0,0.0,False
+E-Commerce Express,Varejo,2,2024-02-01,8,8,0,0,1.1,,69884.35,1748.0,8,8,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2024-03-01,5,5,0,0,0.5,,26132.33,1403.0,5,5,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2024-05-01,12,11,1,0,2.0,10.8,91816.04,1477.0,11,12,91.67,0.0,False
+Distribuidora NordEst,Distribuição,4,2024-05-01,10,10,0,0,0.7,,52393.54,1057.0,10,10,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2024-07-01,6,5,1,0,2.0,8.2,34691.74,1681.0,6,6,83.33,0.0,False
+Distribuidora NordEst,Distribuição,4,2024-07-01,3,3,0,0,0.8,,23907.02,2194.0,3,3,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2024-08-01,6,5,1,0,4.3,21.2,54720.85,1946.0,6,5,83.33,0.0,False
+Distribuidora NordEst,Distribuição,4,2024-08-01,7,6,1,0,1.5,4.0,27266.23,1181.0,6,7,85.71,0.0,False
+Pharma Logistics,Farmacêutico,1,2024-10-01,8,7,0,1,1.8,6.0,38424.62,1709.0,8,7,87.5,12.5,False
+E-Commerce Express,Varejo,2,2024-11-01,5,5,0,0,0.9,,19598.44,1192.0,5,5,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2024-12-01,392,355,32,5,1.7,8.0,3413595.81,1730.0,66,87,90.56,1.28,False
+Auto Peças Sul,Automotivo,2,2022-04-01,8,8,0,0,1.2,,67516.49,1561.0,8,8,100.0,0.0,False
+E-Commerce Express,Varejo,2,2022-05-01,9,9,0,0,1.4,,133135.48,2094.0,9,8,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2022-07-01,4,4,0,0,0.9,,45229.03,1614.0,4,4,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2022-08-01,10,9,1,0,2.2,12.9,73589.47,1391.0,10,10,90.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2022-08-01,7,6,1,0,1.5,3.0,76288.68,2221.0,7,7,85.71,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2022-09-01,8,7,1,0,1.8,5.8,69251.58,1528.0,7,8,87.5,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2022-09-01,7,7,0,0,1.0,,26703.71,952.0,6,7,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2022-11-01,9,8,1,0,1.2,4.9,47048.71,1285.0,8,9,88.89,0.0,False
+Pharma Logistics,Farmacêutico,1,2022-12-01,2,2,0,0,1.1,,13875.75,1613.0,2,2,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2023-01-01,7,7,0,0,0.6,,47043.96,1632.0,6,7,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2023-02-01,7,6,0,1,4.0,23.1,41636.65,1550.0,7,6,85.71,14.29,False
+FrigoBrasil S.A.,Alimentos,2,2023-02-01,3,3,0,0,0.7,,14738.52,941.0,3,3,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2023-05-01,5,4,1,0,1.5,3.7,32124.66,2120.0,5,5,80.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2023-06-01,7,7,0,0,1.1,,35917.59,1445.0,7,7,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2023-07-01,5,5,0,0,0.9,,60965.83,2026.0,5,5,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2023-07-01,5,4,1,0,1.9,5.9,67603.61,2140.0,5,5,80.0,0.0,False
+Auto Peças Sul,Automotivo,2,2023-09-01,10,9,1,0,1.3,2.2,97467.62,1672.0,9,9,90.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2023-10-01,7,6,1,0,1.1,2.2,80681.72,1573.0,6,7,85.71,0.0,False
+Cimentos Centro-Oeste,Construção,5,2023-10-01,10,8,2,0,3.7,15.2,133816.12,1847.0,9,10,80.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2023-12-01,2,1,1,0,2.3,3.1,14989.41,1541.0,2,2,50.0,0.0,True
+Cooperativa Grãos Sul,Agronegócio,4,2024-02-01,8,7,1,0,1.1,2.8,106190.63,1805.0,8,7,87.5,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2024-02-01,7,6,1,0,1.7,8.3,36109.86,1380.0,7,7,85.71,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2024-04-01,6,6,0,0,1.2,,59524.54,1461.0,6,6,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2024-09-01,5,3,1,1,3.4,7.7,36128.55,2150.0,5,5,60.0,20.0,True
+FrigoBrasil S.A.,Alimentos,2,2024-11-01,5,5,0,0,0.9,,35665.99,2020.0,5,5,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2024-11-01,4,4,0,0,0.5,,18551.36,1465.0,4,4,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2022-01-01,4,4,0,0,1.0,,22571.22,1583.0,4,3,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2022-01-01,6,5,1,0,1.1,2.2,68794.31,2421.0,6,6,83.33,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2022-03-01,3,3,0,0,0.6,,19831.32,1708.0,2,3,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2022-04-01,4,4,0,0,1.5,,37546.92,1177.0,4,4,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2022-05-01,11,11,0,0,0.9,,114559.44,1763.0,11,10,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2022-05-01,2,2,0,0,0.2,,10064.46,2004.0,2,2,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2022-06-01,4,4,0,0,1.1,,45899.14,2246.0,4,4,100.0,0.0,False
+E-Commerce Express,Varejo,2,2022-08-01,5,4,1,0,1.7,4.1,61132.68,1994.0,5,5,80.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2022-10-01,7,7,0,0,1.0,,56231.73,1834.0,7,7,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2022-10-01,8,8,0,0,1.0,,56468.92,1322.0,8,8,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2023-04-01,4,4,0,0,1.8,,12761.2,1264.0,3,4,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2023-04-01,10,9,1,0,1.4,5.8,85168.44,2016.0,9,10,90.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2023-09-01,7,7,0,0,1.1,,45183.66,1979.0,7,7,100.0,0.0,False
+E-Commerce Express,Varejo,2,2023-10-01,5,4,0,1,2.9,9.8,26256.79,1789.0,4,5,80.0,20.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2024-05-01,5,5,0,0,1.0,,35319.66,1871.0,5,5,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2024-05-01,7,6,1,0,1.7,3.3,85762.97,1571.0,7,7,85.71,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2024-06-01,9,9,0,0,1.1,,88139.1,2163.0,9,9,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2024-07-01,6,5,1,0,3.0,12.5,59811.0,1927.0,6,6,83.33,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2024-07-01,4,2,2,0,3.6,5.7,24045.65,1536.0,4,4,50.0,0.0,True
+Cooperativa Grãos Sul,Agronegócio,4,2024-08-01,10,9,1,0,1.1,2.1,104691.68,2242.0,10,9,90.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2024-08-01,11,10,1,0,1.2,4.0,110840.5,1846.0,11,11,90.91,0.0,False
+Petroquímica Leste,Petroquímico,3,2024-10-01,5,4,1,0,1.9,4.2,18670.95,661.0,5,5,80.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2022-04-01,7,7,0,0,0.9,,31208.62,693.0,7,7,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2022-04-01,4,4,0,0,1.4,,24673.58,1587.0,4,4,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2022-05-01,6,6,0,0,1.0,,59979.96,2505.0,5,6,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2022-07-01,4,4,0,0,0.9,,21295.26,1662.0,4,4,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2022-08-01,3,3,0,0,0.4,,11869.03,909.0,3,3,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2022-11-01,8,8,0,0,1.1,,39334.52,1253.0,8,8,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2023-08-01,8,6,2,0,2.1,5.2,54100.76,1693.0,7,7,75.0,0.0,True
+FrigoBrasil S.A.,Alimentos,2,2023-08-01,4,2,2,0,2.1,3.0,42818.13,2024.0,4,4,50.0,0.0,True
+Cimentos Centro-Oeste,Construção,5,2023-09-01,9,9,0,0,0.8,,73975.58,1765.0,8,8,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2023-09-01,5,4,1,0,2.2,6.6,19069.56,1190.0,5,5,80.0,0.0,False
+Auto Peças Sul,Automotivo,2,2023-10-01,3,2,1,0,2.8,6.3,18640.97,2002.0,3,3,66.67,0.0,True
+Cooperativa Grãos Sul,Agronegócio,4,2023-11-01,5,3,2,0,3.4,8.1,24977.78,1417.0,5,5,60.0,0.0,True
+FrigoBrasil S.A.,Alimentos,2,2023-11-01,5,5,0,0,1.1,,28920.06,2039.0,5,5,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2023-12-01,9,7,1,1,3.0,10.7,94193.54,1801.0,9,8,77.78,11.11,True
+Petroquímica Leste,Petroquímico,3,2024-04-01,4,3,1,0,1.6,2.3,41852.7,1848.0,4,4,75.0,0.0,True
+FrigoBrasil S.A.,Alimentos,2,2024-12-01,386,348,30,8,1.7,8.4,3416072.64,1876.0,66,89,90.16,2.07,False
+Cooperativa Grãos Sul,Agronegócio,4,2024-12-01,399,352,44,3,1.8,7.8,3407139.98,1696.0,65,87,88.22,0.75,False
+Agro Exporta Ltda,Agronegócio,3,2022-02-01,7,7,0,0,0.8,,29853.52,1225.0,7,7,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2022-07-01,2,1,0,1,4.9,9.7,22930.07,2631.0,2,2,50.0,50.0,True
+Cooperativa Grãos Sul,Agronegócio,4,2022-07-01,8,8,0,0,1.0,,87557.92,1629.0,8,7,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2022-08-01,7,7,0,0,1.1,,46228.38,1221.0,7,7,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2022-09-01,4,4,0,0,1.0,,24023.55,1066.0,4,4,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2022-11-01,8,7,1,0,1.4,6.7,30098.06,1321.0,8,8,87.5,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2022-11-01,4,4,0,0,0.9,,32119.5,1563.0,4,4,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2022-12-01,3,2,0,1,8.4,23.6,26782.13,1280.0,3,3,66.67,33.33,True
+Cimentos Centro-Oeste,Construção,5,2022-12-01,7,7,0,0,0.9,,107585.48,2510.0,7,7,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2023-01-01,11,9,2,0,1.6,4.7,69590.05,1641.0,10,10,81.82,0.0,False
+Cimentos Centro-Oeste,Construção,5,2023-01-01,10,9,1,0,1.1,4.8,116976.45,1814.0,10,9,90.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2023-02-01,2,2,0,0,1.2,,12139.6,1276.0,1,2,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2023-05-01,7,5,2,0,2.0,3.8,78991.73,1391.0,7,6,71.43,0.0,True
+Distribuidora NordEst,Distribuição,4,2023-05-01,7,5,1,1,4.5,12.7,45381.24,1708.0,7,7,71.43,14.29,True
+Distribuidora NordEst,Distribuição,4,2023-06-01,11,11,0,0,1.1,,94435.48,1468.0,11,11,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2023-06-01,4,4,0,0,1.1,,27856.31,1345.0,4,4,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2023-07-01,2,2,0,0,1.0,,17235.74,2758.0,2,2,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2023-08-01,6,5,1,0,1.7,5.7,32224.41,1339.0,6,6,83.33,0.0,False
+Pharma Logistics,Farmacêutico,1,2023-10-01,5,5,0,0,1.0,,21351.34,1137.0,5,5,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2023-11-01,4,4,0,0,0.9,,85772.31,1574.0,2,4,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2024-01-01,4,4,0,0,0.9,,15991.35,813.0,3,4,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2024-02-01,7,7,0,0,1.4,,41789.78,1265.0,7,7,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2024-03-01,5,5,0,0,0.4,,23235.22,1283.0,4,5,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2024-09-01,8,8,0,0,1.0,,85148.3,2221.0,8,8,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2024-09-01,3,2,1,0,2.5,6.2,26184.48,1941.0,3,3,66.67,0.0,True
+Petroquímica Leste,Petroquímico,3,2024-11-01,7,5,1,1,5.7,16.9,28378.63,1015.0,7,7,71.43,14.29,True
+Papel & Celulose Norte,Papel/celulose,6,2024-12-01,373,343,30,0,1.5,7.8,3299022.62,1734.0,66,89,91.96,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2022-01-01,6,5,1,0,1.4,2.4,24036.99,539.0,5,6,83.33,0.0,False
+Distribuidora NordEst,Distribuição,4,2022-02-01,10,8,1,1,4.0,16.0,92362.91,2216.0,9,10,80.0,10.0,False
+Cimentos Centro-Oeste,Construção,5,2022-02-01,3,3,0,0,1.2,,32027.66,2865.0,2,3,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2022-03-01,8,8,0,0,1.2,,57171.35,1085.0,7,7,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2022-03-01,6,4,1,1,5.0,13.7,44812.65,1248.0,6,6,66.67,16.67,True
+FrigoBrasil S.A.,Alimentos,2,2022-06-01,8,7,1,0,1.5,6.7,70044.73,1646.0,8,8,87.5,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2022-06-01,5,4,1,0,4.4,15.8,79570.28,2313.0,4,5,80.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2022-10-01,4,4,0,0,1.5,,25494.44,1939.0,4,4,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2022-12-01,7,7,0,0,1.2,,30459.54,1211.0,6,7,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2023-01-01,3,3,0,0,0.7,,41377.09,2420.0,3,3,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2023-03-01,17,15,2,0,1.6,6.6,211939.9,1939.0,16,15,88.24,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2023-04-01,8,6,2,0,1.6,5.2,34086.25,1212.0,8,8,75.0,0.0,True
+Agro Exporta Ltda,Agronegócio,3,2023-05-01,5,4,1,0,2.1,6.0,14996.69,1142.0,4,5,80.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2023-06-01,5,4,1,0,1.7,3.2,27550.14,1524.0,5,5,80.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2024-01-01,7,7,0,0,1.1,,53828.65,1944.0,6,7,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2024-01-01,7,7,0,0,1.1,,85342.09,2067.0,6,6,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2024-03-01,2,1,1,0,1.4,2.5,31066.83,2090.0,2,2,50.0,0.0,True
+Distribuidora NordEst,Distribuição,4,2024-03-01,5,5,0,0,0.8,,21978.0,1049.0,4,5,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2024-05-01,4,4,0,0,1.0,,11208.84,1034.0,4,4,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2024-06-01,7,7,0,0,1.0,,57958.94,1765.0,7,6,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2024-06-01,3,2,1,0,2.5,4.5,23944.76,2156.0,3,3,66.67,0.0,True
+Papel & Celulose Norte,Papel/celulose,6,2024-07-01,14,10,4,0,2.3,5.8,173537.8,2316.0,13,13,71.43,0.0,True
+Papel & Celulose Norte,Papel/celulose,6,2024-08-01,8,8,0,0,0.9,,87448.23,1896.0,8,8,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2024-09-01,4,2,2,0,4.3,7.1,39065.61,1206.0,4,4,50.0,0.0,True
+E-Commerce Express,Varejo,2,2022-01-01,5,3,2,0,2.4,4.0,54238.97,1828.0,5,5,60.0,0.0,True
+Pharma Logistics,Farmacêutico,1,2022-07-01,3,3,0,0,0.8,,20877.76,1512.0,3,3,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2022-08-01,8,7,1,0,1.3,3.5,83415.14,2303.0,8,8,87.5,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2022-08-01,3,3,0,0,1.1,,25130.04,1744.0,3,3,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2022-09-01,6,5,1,0,3.4,13.9,55151.27,1865.0,6,5,83.33,0.0,False
+Distribuidora NordEst,Distribuição,4,2022-09-01,7,6,1,0,1.9,5.9,84800.77,1815.0,7,7,85.71,0.0,False
+E-Commerce Express,Varejo,2,2022-10-01,6,6,0,0,1.6,,109278.43,2019.0,6,6,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2022-11-01,5,5,0,0,1.3,,49631.9,2043.0,5,5,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2022-12-01,5,4,1,0,2.4,8.5,99202.92,1831.0,5,5,80.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2023-01-01,6,6,0,0,0.7,,63461.89,1784.0,6,6,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2023-02-01,5,4,1,0,3.7,14.9,50512.18,2277.0,5,5,80.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2023-02-01,4,4,0,0,1.5,,79505.89,2305.0,4,4,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2023-03-01,7,7,0,0,0.9,,32565.25,1459.0,7,7,100.0,0.0,False
+E-Commerce Express,Varejo,2,2023-04-01,7,7,0,0,0.9,,76283.18,2111.0,7,6,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2023-05-01,4,4,0,0,0.7,,56002.07,1866.0,4,4,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2023-06-01,9,9,0,0,1.0,,98812.11,2121.0,9,9,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2023-07-01,6,6,0,0,1.1,,52991.17,2010.0,6,6,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2023-07-01,5,4,1,0,1.9,4.1,33730.73,1801.0,5,5,80.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2023-10-01,3,2,1,0,2.0,2.8,29151.44,1891.0,3,3,66.67,0.0,True
+Cooperativa Grãos Sul,Agronegócio,4,2023-10-01,10,9,1,0,2.7,19.2,121204.9,2179.0,9,10,90.0,0.0,False
+Auto Peças Sul,Automotivo,2,2023-11-01,6,6,0,0,1.1,,36873.62,1577.0,6,6,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2024-02-01,11,9,2,0,1.5,4.0,89371.48,1817.0,11,11,81.82,0.0,False
+Cimentos Centro-Oeste,Construção,5,2024-02-01,2,2,0,0,1.2,,17770.89,1320.0,2,2,100.0,0.0,False
+E-Commerce Express,Varejo,2,2024-05-01,10,8,2,0,1.9,6.5,106167.56,1929.0,9,9,80.0,0.0,False
+E-Commerce Express,Varejo,2,2024-07-01,4,4,0,0,0.6,,83979.29,2541.0,4,4,100.0,0.0,False
+E-Commerce Express,Varejo,2,2024-08-01,7,6,1,0,1.4,6.0,52950.0,1820.0,7,7,85.71,0.0,False
+Petroquímica Leste,Petroquímico,3,2024-09-01,4,4,0,0,0.8,,16412.32,1351.0,4,4,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2024-11-01,6,5,1,0,3.7,16.0,71912.03,1453.0,6,6,83.33,0.0,False
+Distribuidora NordEst,Distribuição,4,2024-11-01,4,4,0,0,0.9,,25231.42,1949.0,4,3,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2024-12-01,358,334,18,6,1.4,7.7,3146265.79,1721.0,66,90,93.3,1.68,False
+Auto Peças Sul,Automotivo,2,2022-01-01,11,11,0,0,1.0,,101329.89,1847.0,10,10,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2022-02-01,3,3,0,0,1.1,,73692.03,2908.0,3,2,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2022-03-01,6,5,1,0,1.7,4.3,41359.93,1579.0,5,6,83.33,0.0,False
+Pharma Logistics,Farmacêutico,1,2022-06-01,3,3,0,0,1.1,,19733.84,2104.0,3,3,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2022-09-01,6,6,0,0,0.9,,25699.75,1103.0,6,6,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2022-10-01,3,3,0,0,0.9,,8447.57,1469.0,3,3,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2023-02-01,10,9,1,0,1.7,10.6,88743.4,1658.0,9,9,90.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2023-03-01,6,6,0,0,0.9,,78422.86,2107.0,6,6,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2023-03-01,6,6,0,0,0.8,,73566.37,2078.0,6,6,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2023-04-01,6,6,0,0,1.3,,16443.42,701.0,6,6,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2023-07-01,4,3,1,0,1.2,2.3,19016.48,1655.0,4,4,75.0,0.0,True
+E-Commerce Express,Varejo,2,2023-08-01,10,10,0,0,1.2,,111794.71,1859.0,10,9,100.0,0.0,False
+E-Commerce Express,Varejo,2,2023-11-01,16,16,0,0,1.2,,107856.26,1785.0,14,14,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2024-01-01,5,5,0,0,0.9,,36964.46,1309.0,5,5,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2024-02-01,2,2,0,0,0.8,,5069.39,900.0,2,2,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2024-03-01,6,6,0,0,1.3,,23388.19,1506.0,6,6,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2024-05-01,8,8,0,0,1.0,,72282.01,1637.0,8,8,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2024-06-01,6,6,0,0,1.3,,46275.97,1894.0,6,6,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2024-07-01,2,1,1,0,4.6,7.7,15770.53,769.0,2,2,50.0,0.0,True
+Auto Peças Sul,Automotivo,2,2024-08-01,13,13,0,0,1.0,,131110.41,2252.0,11,11,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2024-11-01,3,3,0,0,0.3,,27680.46,2476.0,3,3,100.0,0.0,False
+E-Commerce Express,Varejo,2,2024-12-01,380,352,20,8,1.5,8.1,3359194.76,1784.0,66,90,92.63,2.11,False
+FrigoBrasil S.A.,Alimentos,2,2022-02-01,4,3,1,0,1.7,3.0,61175.74,2462.0,4,4,75.0,0.0,True
+Cooperativa Grãos Sul,Agronegócio,4,2022-02-01,4,4,0,0,1.2,,42526.68,2446.0,4,4,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2022-03-01,5,5,0,0,1.1,,30749.61,2101.0,5,4,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2022-03-01,3,2,1,0,3.8,9.0,15740.97,1380.0,3,3,66.67,0.0,True
+Papel & Celulose Norte,Papel/celulose,6,2022-05-01,5,4,1,0,4.1,15.5,33918.71,1812.0,5,5,80.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2022-06-01,5,5,0,0,0.9,,28582.5,1797.0,5,5,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2022-06-01,8,8,0,0,1.0,,67255.5,2244.0,8,8,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2022-07-01,11,10,1,0,1.2,4.4,126765.2,2501.0,10,10,90.91,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2022-11-01,5,5,0,0,0.9,,50371.88,2441.0,5,5,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2023-03-01,6,4,1,1,2.3,6.5,49778.67,1708.0,6,6,66.67,16.67,True
+E-Commerce Express,Varejo,2,2023-12-01,5,4,1,0,2.4,8.9,50375.67,1986.0,5,5,80.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2024-01-01,7,7,0,0,0.6,,86851.08,1738.0,7,7,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2024-01-01,13,13,0,0,1.1,,159689.11,1733.0,12,13,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2024-03-01,10,8,2,0,1.9,5.7,59278.84,1611.0,10,10,80.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2024-03-01,8,6,1,1,3.1,9.5,62919.98,1527.0,8,8,75.0,12.5,True
+E-Commerce Express,Varejo,2,2024-04-01,8,8,0,0,0.7,,59268.14,1654.0,7,8,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2024-06-01,5,4,1,0,1.9,5.4,49956.58,1746.0,5,5,80.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2024-06-01,4,4,0,0,0.5,,23447.6,1933.0,4,4,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2024-10-01,11,9,1,1,2.5,8.6,53542.18,1217.0,11,11,81.82,9.09,False
+Petroquímica Leste,Petroquímico,3,2022-01-01,8,8,0,0,0.8,,58468.83,1362.0,8,7,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2022-02-01,6,6,0,0,1.0,,84548.97,2181.0,6,6,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2022-05-01,4,3,1,0,1.0,2.2,45864.29,2305.0,4,4,75.0,0.0,True
+Petroquímica Leste,Petroquímico,3,2022-10-01,6,6,0,0,1.2,,50402.01,1434.0,6,6,100.0,0.0,False
+E-Commerce Express,Varejo,2,2022-12-01,11,10,0,1,2.7,19.1,108708.3,2172.0,11,10,90.91,9.09,False
+E-Commerce Express,Varejo,2,2023-01-01,8,7,1,0,2.0,6.4,86594.85,1583.0,7,7,87.5,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2023-03-01,7,7,0,0,0.9,,52994.28,1671.0,6,7,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2023-04-01,4,4,0,0,1.4,,41237.99,1505.0,4,4,100.0,0.0,False
+E-Commerce Express,Varejo,2,2023-05-01,5,4,0,1,6.2,27.4,44738.34,1520.0,5,5,80.0,20.0,False
+E-Commerce Express,Varejo,2,2023-06-01,3,3,0,0,0.6,,24867.2,1677.0,3,3,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2024-01-01,4,3,1,0,2.5,7.0,54452.23,1933.0,4,4,75.0,0.0,True
+Auto Peças Sul,Automotivo,2,2024-03-01,8,7,0,1,2.2,11.7,68172.67,1656.0,7,8,87.5,12.5,False
+Petroquímica Leste,Petroquímico,3,2024-05-01,12,11,1,0,1.7,7.8,132837.74,1953.0,12,12,91.67,0.0,False
+Petroquímica Leste,Petroquímico,3,2024-07-01,4,4,0,0,1.4,,18254.14,1036.0,4,4,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2024-08-01,9,9,0,0,1.1,,78396.36,1752.0,8,7,100.0,0.0,False
+E-Commerce Express,Varejo,2,2024-09-01,4,4,0,0,1.4,,28534.92,1900.0,4,4,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2024-10-01,11,10,1,0,1.2,2.6,135067.81,1441.0,10,10,90.91,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2024-10-01,5,5,0,0,1.4,,43878.69,2099.0,5,5,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2022-01-01,8,8,0,0,0.8,,74340.38,1344.0,8,7,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2022-04-01,7,7,0,0,0.7,,35861.91,970.0,7,7,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2022-04-01,2,2,0,0,0.8,,22883.63,2992.0,2,2,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2022-09-01,4,4,0,0,1.0,,40113.54,3254.0,4,4,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2022-10-01,5,5,0,0,1.0,,58950.57,1927.0,4,5,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2022-12-01,8,8,0,0,0.9,,46747.68,959.0,8,8,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2023-01-01,4,2,2,0,4.0,7.5,36984.01,1367.0,4,4,50.0,0.0,True
+Auto Peças Sul,Automotivo,2,2023-02-01,6,6,0,0,0.7,,32657.36,2029.0,5,6,100.0,0.0,False
+E-Commerce Express,Varejo,2,2023-03-01,7,6,1,0,1.0,2.2,14698.68,847.0,7,7,85.71,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2023-04-01,1,0,1,0,7.1,7.1,29366.1,3135.0,1,1,0.0,0.0,True
+Papel & Celulose Norte,Papel/celulose,6,2023-05-01,7,6,1,0,4.4,23.2,53136.92,1521.0,6,6,85.71,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2023-06-01,13,11,2,0,2.1,7.5,113457.8,1835.0,13,12,84.62,0.0,False
+Auto Peças Sul,Automotivo,2,2023-07-01,3,3,0,0,0.6,,11662.58,1259.0,3,3,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2023-08-01,6,6,0,0,0.9,,60656.45,1716.0,6,6,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2023-08-01,5,5,0,0,1.1,,33464.75,942.0,5,5,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2023-09-01,4,4,0,0,0.8,,13015.0,1130.0,4,3,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2023-09-01,5,5,0,0,0.7,,24225.57,1014.0,5,5,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2023-11-01,5,5,0,0,1.4,,42920.4,1472.0,4,4,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2023-11-01,6,5,1,0,1.6,3.7,56799.46,2566.0,6,6,83.33,0.0,False
+Pharma Logistics,Farmacêutico,1,2023-12-01,5,4,1,0,1.4,3.4,23236.75,898.0,5,5,80.0,0.0,False
+Auto Peças Sul,Automotivo,2,2024-02-01,6,6,0,0,0.6,,50231.57,2172.0,6,6,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2024-04-01,5,3,2,0,2.2,4.7,24600.09,1590.0,5,5,60.0,0.0,True
+Agro Exporta Ltda,Agronegócio,3,2024-05-01,3,2,1,0,2.1,3.1,27071.0,2030.0,3,3,66.67,0.0,True
+Agro Exporta Ltda,Agronegócio,3,2024-07-01,4,4,0,0,1.1,,35921.24,1822.0,4,4,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2024-08-01,6,5,0,1,5.4,26.0,34466.5,1662.0,6,6,83.33,16.67,False
+Papel & Celulose Norte,Papel/celulose,6,2024-09-01,4,4,0,0,1.0,,14935.14,1213.0,4,4,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2024-11-01,5,4,0,1,3.1,12.5,33541.91,1498.0,4,4,80.0,20.0,False
+Cimentos Centro-Oeste,Construção,5,2024-12-01,402,376,26,0,1.3,6.9,3129403.28,1596.0,66,90,93.53,0.0,False
+Distribuidora NordEst,Distribuição,4,2024-12-01,391,348,40,3,1.7,7.5,3410294.53,1772.0,66,90,89.0,0.77,False
+Pharma Logistics,Farmacêutico,1,2022-01-01,3,3,0,0,0.7,,23531.75,2385.0,3,3,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2022-03-01,6,5,0,1,3.2,14.9,59162.37,1913.0,6,6,83.33,16.67,False
+Petroquímica Leste,Petroquímico,3,2022-05-01,8,8,0,0,1.3,,118544.87,2551.0,8,8,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2022-06-01,4,4,0,0,1.0,,34668.49,2635.0,4,4,100.0,0.0,False
+E-Commerce Express,Varejo,2,2022-07-01,8,7,1,0,1.6,2.2,89375.79,1661.0,8,8,87.5,0.0,False
+Pharma Logistics,Farmacêutico,1,2022-10-01,3,2,1,0,1.3,2.6,13674.65,1624.0,3,3,66.67,0.0,True
+E-Commerce Express,Varejo,2,2022-11-01,6,6,0,0,0.8,,47456.98,1476.0,5,6,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2023-04-01,6,6,0,0,0.7,,73589.35,1821.0,6,5,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2023-12-01,4,3,1,0,1.8,4.0,20882.11,1537.0,3,4,75.0,0.0,True
+Agro Exporta Ltda,Agronegócio,3,2024-04-01,10,10,0,0,1.2,,78365.35,1705.0,10,9,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2024-05-01,5,5,0,0,0.9,,24597.55,1275.0,5,5,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2024-06-01,5,4,0,1,5.8,25.4,19284.27,1443.0,5,5,80.0,20.0,False
+Pharma Logistics,Farmacêutico,1,2024-07-01,7,7,0,0,0.9,,97917.96,2722.0,6,7,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2024-08-01,5,5,0,0,0.9,,18654.73,1156.0,5,5,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2024-10-01,9,7,2,0,2.7,8.8,25284.86,922.0,9,9,77.78,0.0,True
+Distribuidora NordEst,Distribuição,4,2024-10-01,11,9,2,0,2.0,6.1,93459.18,1745.0,11,10,81.82,0.0,False
+E-Commerce Express,Varejo,2,2022-03-01,9,8,1,0,1.4,3.8,107633.19,1961.0,8,9,88.89,0.0,False
+Petroquímica Leste,Petroquímico,3,2022-04-01,3,2,1,0,3.5,8.3,7546.43,806.0,3,3,66.67,0.0,True
+E-Commerce Express,Varejo,2,2022-06-01,8,8,0,0,1.1,,82370.77,1882.0,8,8,100.0,0.0,False
+Auto Peças Sul,Automotivo,2,2022-07-01,6,5,0,1,2.4,9.8,28097.62,921.0,5,6,83.33,16.67,False
+Papel & Celulose Norte,Papel/celulose,6,2022-08-01,11,9,2,0,1.7,5.1,88271.46,1691.0,11,10,81.82,0.0,False
+Auto Peças Sul,Automotivo,2,2022-11-01,5,4,1,0,1.6,3.4,39881.12,1705.0,5,5,80.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2023-08-01,4,4,0,0,1.2,,35869.09,1593.0,4,4,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2023-09-01,10,10,0,0,1.1,,81245.12,1728.0,9,8,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2023-10-01,5,5,0,0,1.0,,41712.81,1211.0,5,5,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2023-11-01,3,3,0,0,0.8,,45806.53,1811.0,3,3,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2023-12-01,4,4,0,0,0.9,,38182.8,2398.0,4,4,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2023-12-01,4,3,1,0,3.4,11.3,27409.34,1503.0,4,3,75.0,0.0,True
+Distribuidora NordEst,Distribuição,4,2024-04-01,13,12,1,0,1.4,6.3,63495.1,1527.0,10,13,92.31,0.0,False
+Cimentos Centro-Oeste,Construção,5,2024-04-01,6,6,0,0,0.9,,60930.71,1813.0,6,6,100.0,0.0,False
+E-Commerce Express,Varejo,2,2024-06-01,7,7,0,0,0.9,,63295.1,1255.0,7,7,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2024-10-01,5,5,0,0,0.8,,30261.45,1656.0,5,4,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2024-12-01,361,325,13,23,1.8,8.9,3322613.53,1842.0,65,90,90.03,6.37,False
+Agro Exporta Ltda,Agronegócio,3,2022-03-01,7,6,1,0,1.3,5.2,65508.12,1911.0,7,7,85.71,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2022-04-01,9,8,1,0,3.4,21.5,95133.7,1742.0,8,9,88.89,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2022-06-01,5,5,0,0,1.0,,49397.17,2168.0,5,5,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2022-07-01,9,9,0,0,0.9,,116685.02,1812.0,9,9,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2022-07-01,5,5,0,0,0.9,,55300.61,2276.0,5,5,100.0,0.0,False
+Petroquímica Leste,Petroquímico,3,2022-08-01,6,6,0,0,0.7,,54689.4,1329.0,6,6,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2022-09-01,8,8,0,0,0.8,,66347.81,1453.0,8,8,100.0,0.0,False
+Cimentos Centro-Oeste,Construção,5,2022-11-01,5,5,0,0,1.1,,21894.28,1214.0,5,5,100.0,0.0,False
+Distribuidora NordEst,Distribuição,4,2022-11-01,8,7,1,0,1.4,5.1,54472.33,1627.0,8,8,87.5,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2022-12-01,6,6,0,0,0.8,,47643.72,1765.0,6,6,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2022-12-01,8,7,1,0,1.4,5.1,43201.6,1768.0,7,8,87.5,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2023-01-01,2,2,0,0,0.1,,3607.97,760.0,2,2,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2023-01-01,6,6,0,0,0.7,,28281.08,1311.0,6,6,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2023-02-01,5,5,0,0,1.1,,39522.27,1687.0,5,5,100.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2023-05-01,3,3,0,0,0.5,,25711.37,1722.0,3,3,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2023-05-01,4,4,0,0,1.0,,31858.9,1628.0,3,4,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2023-06-01,10,9,1,0,1.1,2.3,84895.2,1667.0,10,10,90.0,0.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2023-06-01,10,8,2,0,2.4,7.1,160044.14,2679.0,9,9,80.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2023-07-01,7,7,0,0,0.8,,92990.79,1715.0,7,6,100.0,0.0,False
+Papel & Celulose Norte,Papel/celulose,6,2023-09-01,7,6,1,0,1.4,3.6,55994.79,1234.0,7,7,85.71,0.0,False
+Petroquímica Leste,Petroquímico,3,2023-10-01,9,7,2,0,1.9,5.8,49461.79,1848.0,9,8,77.78,0.0,True
+Auto Peças Sul,Automotivo,2,2023-12-01,9,9,0,0,0.9,,87866.66,1517.0,9,9,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2024-02-01,4,3,0,1,3.9,13.0,44171.45,1849.0,4,4,75.0,25.0,True
+Auto Peças Sul,Automotivo,2,2024-04-01,7,7,0,0,1.1,,73389.18,2786.0,6,7,100.0,0.0,False
+Agro Exporta Ltda,Agronegócio,3,2024-06-01,10,10,0,0,0.7,,77417.1,1422.0,10,10,100.0,0.0,False
+FrigoBrasil S.A.,Alimentos,2,2024-09-01,10,9,0,1,1.9,10.4,56591.51,1446.0,9,9,90.0,10.0,False
+Cooperativa Grãos Sul,Agronegócio,4,2024-09-01,5,4,1,0,4.2,16.9,27000.33,1794.0,5,5,80.0,0.0,False
+E-Commerce Express,Varejo,2,2024-10-01,9,9,0,0,0.8,,88964.83,2250.0,8,9,100.0,0.0,False
+Pharma Logistics,Farmacêutico,1,2024-11-01,2,2,0,0,0.6,,10858.99,1106.0,2,2,100.0,0.0,False

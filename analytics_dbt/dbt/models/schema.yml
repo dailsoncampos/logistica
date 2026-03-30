@@ -1,0 +1,128 @@
+version: 2
+
+models:
+
+  # ── Staging ──────────────────────────────────────────────────────────────
+
+  - name: stg_trips
+    description: >
+      Viagens limpas e tipadas. Cada linha representa uma viagem
+      completa de um veículo com motorista e carga definidos.
+    columns:
+      - name: viagem_id
+        description: Identificador único da viagem
+        tests: [unique, not_null]
+      - name: veiculo_id
+        tests: [not_null]
+      - name: motorista_id
+        tests: [not_null]
+      - name: distancia_km
+        tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 10
+                max_value: 5000
+      - name: frete_reais
+        tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+      - name: status_entrega
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['no_prazo', 'atraso_leve', 'atraso_grave']
+      - name: consumo_real_kml
+        tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 1.0
+                max_value: 8.0
+
+  - name: stg_drivers
+    description: Motoristas com perfil de risco e dados cadastrais limpos.
+    columns:
+      - name: motorista_id
+        tests: [unique, not_null]
+      - name: cnh_categoria
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['C', 'D', 'E']  # corrigido: indentação de values
+
+  - name: stg_fleet
+    description: Frota com parâmetros técnicos e status operacional.
+    columns:
+      - name: veiculo_id
+        tests: [unique, not_null]
+      - name: status
+        tests:                            # corrigido: arguments estava fora do teste
+          - accepted_values:
+              arguments:
+                values: ['ativo', 'manutencao', 'baixado']
+      - name: capacidade_ton
+        tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 5
+                max_value: 80
+
+  - name: stg_occurrences
+    description: Ocorrências registradas durante as viagens.
+    columns:
+      - name: ocorrencia_id
+        tests: [unique, not_null]
+      - name: impacto
+        tests:                            # corrigido: arguments estava fora do teste
+          - accepted_values:
+              arguments:
+                values: ['baixo', 'medio', 'alto', 'critico']
+
+  - name: stg_refueling
+    description: Abastecimentos realizados por viagem.
+    columns:
+      - name: abastecimento_id
+        tests: [unique, not_null]
+      - name: litros
+        tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 1             # corrigido: indentação de min_value
+                max_value: 1000
+      - name: preco_litro
+        tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 4.0
+                max_value: 10.0
+
+  # ── Intermediate ─────────────────────────────────────────────────────────
+
+  - name: int_cpk_per_vehicle
+    description: >
+      CPK (Custo Por Km) por veículo e mês. Compõe combustível,
+      manutenção e depreciação estimada.
+    columns:
+      - name: veiculo_id
+        tests: [not_null]
+      - name: mes_referencia
+        tests: [not_null]
+      - name: cpk_reais
+        description: Custo total por km rodado em R$
+        tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0.50
+                max_value: 20.0
+
+  - name: int_driver_score
+    description: >
+      Score composto de motorista por trimestre. Pondera OTD,
+      eficiência de combustível, segurança e multas.
+    columns:
+      - name: motorista_id
+        tests: [not_null]
+      - name: trimestre
+        tests: [not_null]
